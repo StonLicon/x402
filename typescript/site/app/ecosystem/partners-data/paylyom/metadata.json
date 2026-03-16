@@ -1,0 +1,7 @@
+{
+  "name": "PayLyom",
+  "description": "Crypto payment infrastructure for merchants — payment links, POS, subscriptions, and affiliate tracking. x402-gated APIs for verifying payments, checking transaction status, and creating payment links. USDC on Base mainnet, pay-per-request with no API keys or signups required.",
+  "logoUrl": "/logos/paylyom.png",
+  "websiteUrl": "https://www.paylyom.com/api/x402/verify-payment",
+  "category": "Services/Endpoints"
+}
